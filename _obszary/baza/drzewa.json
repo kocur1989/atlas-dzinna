@@ -1,0 +1,2405 @@
+{
+ "_opis": "Gatunki SpeedTree z gry (drzewa.py katalog): rodzina, kształt zastępczy w Blenderze, rozmiar = wysokość i promien = promień korony prawdziwego modelu (m, z zrzutu SpeedTree gry, drzewa_speedtree\\zrzut.py)",
+ "drzewa": [
+  {
+   "spt": "df_01",
+   "rodzina": "df",
+   "nazwa": "jodła Douglasa",
+   "ksztalt": "iglaste",
+   "rozmiar": 33.38,
+   "promien": 9.08
+  },
+  {
+   "spt": "df_02",
+   "rodzina": "df",
+   "nazwa": "jodła Douglasa",
+   "ksztalt": "iglaste",
+   "rozmiar": 27.01,
+   "promien": 9.47
+  },
+  {
+   "spt": "df_03",
+   "rodzina": "df",
+   "nazwa": "jodła Douglasa",
+   "ksztalt": "iglaste",
+   "rozmiar": 24.56,
+   "promien": 9.26
+  },
+  {
+   "spt": "df_04",
+   "rodzina": "df",
+   "nazwa": "jodła Douglasa",
+   "ksztalt": "iglaste",
+   "rozmiar": 28.54,
+   "promien": 8.75
+  },
+  {
+   "spt": "drz_l25_gaj_01",
+   "rodzina": "drz_l25_gaj",
+   "nazwa": "gaj (25)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 15.44,
+   "promien": 7.48
+  },
+  {
+   "spt": "drz_l25_gaj_02",
+   "rodzina": "drz_l25_gaj",
+   "nazwa": "gaj (25)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 16.22,
+   "promien": 5.97
+  },
+  {
+   "spt": "drz_l25_gaj_03",
+   "rodzina": "drz_l25_gaj",
+   "nazwa": "gaj (25)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 16.23,
+   "promien": 5.88
+  },
+  {
+   "spt": "drz_l25_gaj_04",
+   "rodzina": "drz_l25_gaj",
+   "nazwa": "gaj (25)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 13.44,
+   "promien": 6.28
+  },
+  {
+   "spt": "es_01",
+   "rodzina": "es",
+   "nazwa": "wiąz",
+   "ksztalt": "lisciaste",
+   "rozmiar": 16.9,
+   "promien": 6.12
+  },
+  {
+   "spt": "es_02",
+   "rodzina": "es",
+   "nazwa": "wiąz",
+   "ksztalt": "lisciaste",
+   "rozmiar": 24.44,
+   "promien": 7.79
+  },
+  {
+   "spt": "gr_01",
+   "rodzina": "gr",
+   "nazwa": "topola szara",
+   "ksztalt": "lisciaste",
+   "rozmiar": 17.66,
+   "promien": 5.56
+  },
+  {
+   "spt": "gr_02",
+   "rodzina": "gr",
+   "nazwa": "topola szara",
+   "ksztalt": "lisciaste",
+   "rozmiar": 16.44,
+   "promien": 5.13
+  },
+  {
+   "spt": "gr_03",
+   "rodzina": "gr",
+   "nazwa": "topola szara",
+   "ksztalt": "lisciaste",
+   "rozmiar": 2.59,
+   "promien": 2.42
+  },
+  {
+   "spt": "gr_04",
+   "rodzina": "gr",
+   "nazwa": "topola szara",
+   "ksztalt": "lisciaste",
+   "rozmiar": 2.65,
+   "promien": 2.76
+  },
+  {
+   "spt": "gr_05",
+   "rodzina": "gr",
+   "nazwa": "topola szara",
+   "ksztalt": "lisciaste",
+   "rozmiar": 11.5,
+   "promien": 4.91
+  },
+  {
+   "spt": "gr_06",
+   "rodzina": "gr",
+   "nazwa": "topola szara",
+   "ksztalt": "lisciaste",
+   "rozmiar": 6.0,
+   "promien": 3.39
+  },
+  {
+   "spt": "gr_07",
+   "rodzina": "gr",
+   "nazwa": "topola szara",
+   "ksztalt": "lisciaste",
+   "rozmiar": 16.23,
+   "promien": 5.6
+  },
+  {
+   "spt": "gr_08",
+   "rodzina": "gr",
+   "nazwa": "topola szara",
+   "ksztalt": "lisciaste",
+   "rozmiar": 3.11,
+   "promien": 3.92
+  },
+  {
+   "spt": "kwiaty_01",
+   "rodzina": "kwiaty",
+   "nazwa": "kwiaty (SpeedTree)",
+   "ksztalt": "krzak",
+   "rozmiar": 1.47,
+   "promien": 1.62
+  },
+  {
+   "spt": "kwiaty_02",
+   "rodzina": "kwiaty",
+   "nazwa": "kwiaty (SpeedTree)",
+   "ksztalt": "krzak",
+   "rozmiar": 1.16,
+   "promien": 0.95
+  },
+  {
+   "spt": "kwiaty_03",
+   "rodzina": "kwiaty",
+   "nazwa": "kwiaty (SpeedTree)",
+   "ksztalt": "krzak",
+   "rozmiar": 1.9,
+   "promien": 0.67
+  },
+  {
+   "spt": "l08_krzak_01",
+   "rodzina": "l08_krzak",
+   "nazwa": "krzak (Kaer Morhen)",
+   "ksztalt": "krzak",
+   "rozmiar": 2.88,
+   "promien": 2.25
+  },
+  {
+   "spt": "l08_krzak_02",
+   "rodzina": "l08_krzak",
+   "nazwa": "krzak (Kaer Morhen)",
+   "ksztalt": "krzak",
+   "rozmiar": 4.4,
+   "promien": 2.98
+  },
+  {
+   "spt": "l08_krzak_03",
+   "rodzina": "l08_krzak",
+   "nazwa": "krzak (Kaer Morhen)",
+   "ksztalt": "krzak",
+   "rozmiar": 4.28,
+   "promien": 3.21
+  },
+  {
+   "spt": "l08_krzak_04",
+   "rodzina": "l08_krzak",
+   "nazwa": "krzak (Kaer Morhen)",
+   "ksztalt": "krzak",
+   "rozmiar": 4.43,
+   "promien": 2.82
+  },
+  {
+   "spt": "l08_krzak_05",
+   "rodzina": "l08_krzak",
+   "nazwa": "krzak (Kaer Morhen)",
+   "ksztalt": "krzak",
+   "rozmiar": 4.24,
+   "promien": 3.15
+  },
+  {
+   "spt": "l08_krzak_06",
+   "rodzina": "l08_krzak",
+   "nazwa": "krzak (Kaer Morhen)",
+   "ksztalt": "krzak",
+   "rozmiar": 3.51,
+   "promien": 2.84
+  },
+  {
+   "spt": "l08_sosenka_01",
+   "rodzina": "l08_sosenka",
+   "nazwa": "młoda sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 8.7,
+   "promien": 1.98
+  },
+  {
+   "spt": "l08_sosenka_02",
+   "rodzina": "l08_sosenka",
+   "nazwa": "młoda sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 11.48,
+   "promien": 2.68
+  },
+  {
+   "spt": "l08_sosenka_03",
+   "rodzina": "l08_sosenka",
+   "nazwa": "młoda sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 6.93,
+   "promien": 1.65
+  },
+  {
+   "spt": "l08_sosenka_04",
+   "rodzina": "l08_sosenka",
+   "nazwa": "młoda sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 7.7,
+   "promien": 1.87
+  },
+  {
+   "spt": "l08_sosenka_05",
+   "rodzina": "l08_sosenka",
+   "nazwa": "młoda sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 8.08,
+   "promien": 1.92
+  },
+  {
+   "spt": "l08_sosenka_06",
+   "rodzina": "l08_sosenka",
+   "nazwa": "młoda sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 9.12,
+   "promien": 2.26
+  },
+  {
+   "spt": "l08_sosna_01",
+   "rodzina": "l08_sosna",
+   "nazwa": "sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 19.14,
+   "promien": 6.07
+  },
+  {
+   "spt": "l08_sosna_02",
+   "rodzina": "l08_sosna",
+   "nazwa": "sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 18.34,
+   "promien": 5.43
+  },
+  {
+   "spt": "l08_sosna_03",
+   "rodzina": "l08_sosna",
+   "nazwa": "sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 16.08,
+   "promien": 4.72
+  },
+  {
+   "spt": "l08_sosna_04",
+   "rodzina": "l08_sosna",
+   "nazwa": "sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 17.34,
+   "promien": 4.9
+  },
+  {
+   "spt": "l08_sosna_05",
+   "rodzina": "l08_sosna",
+   "nazwa": "sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 16.17,
+   "promien": 4.86
+  },
+  {
+   "spt": "l08_sosna_06",
+   "rodzina": "l08_sosna",
+   "nazwa": "sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 15.98,
+   "promien": 5.3
+  },
+  {
+   "spt": "l08_sosna_07",
+   "rodzina": "l08_sosna",
+   "nazwa": "sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 16.78,
+   "promien": 5.35
+  },
+  {
+   "spt": "l08_sosna_08",
+   "rodzina": "l08_sosna",
+   "nazwa": "sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 15.57,
+   "promien": 4.84
+  },
+  {
+   "spt": "l08_sosna_09",
+   "rodzina": "l08_sosna",
+   "nazwa": "sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 20.09,
+   "promien": 7.4
+  },
+  {
+   "spt": "l08_sosna_10",
+   "rodzina": "l08_sosna",
+   "nazwa": "sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 13.73,
+   "promien": 4.5
+  },
+  {
+   "spt": "l08_sosna_11",
+   "rodzina": "l08_sosna",
+   "nazwa": "sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 18.62,
+   "promien": 6.02
+  },
+  {
+   "spt": "l08_sosna_12",
+   "rodzina": "l08_sosna",
+   "nazwa": "sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 17.9,
+   "promien": 5.39
+  },
+  {
+   "spt": "l08_sosna_13",
+   "rodzina": "l08_sosna",
+   "nazwa": "sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 19.56,
+   "promien": 5.46
+  },
+  {
+   "spt": "l08_sosna_14",
+   "rodzina": "l08_sosna",
+   "nazwa": "sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 12.26,
+   "promien": 3.48
+  },
+  {
+   "spt": "l08_sosna_15",
+   "rodzina": "l08_sosna",
+   "nazwa": "sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 18.18,
+   "promien": 4.91
+  },
+  {
+   "spt": "l08_sosna_16",
+   "rodzina": "l08_sosna",
+   "nazwa": "sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 10.68,
+   "promien": 4.84
+  },
+  {
+   "spt": "l08_sosna_17",
+   "rodzina": "l08_sosna",
+   "nazwa": "sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 9.4,
+   "promien": 4.72
+  },
+  {
+   "spt": "l08_sosna_18",
+   "rodzina": "l08_sosna",
+   "nazwa": "sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 10.55,
+   "promien": 4.84
+  },
+  {
+   "spt": "l08_sosna_19",
+   "rodzina": "l08_sosna",
+   "nazwa": "sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 11.32,
+   "promien": 5.5
+  },
+  {
+   "spt": "l08_sosna_20",
+   "rodzina": "l08_sosna",
+   "nazwa": "sosna (Kaer Morhen)",
+   "ksztalt": "iglaste",
+   "rozmiar": 9.58,
+   "promien": 5.19
+  },
+  {
+   "spt": "l08_trawa_01",
+   "rodzina": "l08_trawa",
+   "nazwa": "kępa trawy (SpeedTree)",
+   "ksztalt": "krzak",
+   "rozmiar": 1.09,
+   "promien": 1.01
+  },
+  {
+   "spt": "l08_trawa_02",
+   "rodzina": "l08_trawa",
+   "nazwa": "kępa trawy (SpeedTree)",
+   "ksztalt": "krzak",
+   "rozmiar": 1.1,
+   "promien": 1.02
+  },
+  {
+   "spt": "l08_trawa_03",
+   "rodzina": "l08_trawa",
+   "nazwa": "kępa trawy (SpeedTree)",
+   "ksztalt": "krzak",
+   "rozmiar": 1.35,
+   "promien": 1.3
+  },
+  {
+   "spt": "l08_trawa_04",
+   "rodzina": "l08_trawa",
+   "nazwa": "kępa trawy (SpeedTree)",
+   "ksztalt": "krzak",
+   "rozmiar": 1.0,
+   "promien": 1.35
+  },
+  {
+   "spt": "l08_trawa_05",
+   "rodzina": "l08_trawa",
+   "nazwa": "kępa trawy (SpeedTree)",
+   "ksztalt": "krzak",
+   "rozmiar": 0.97,
+   "promien": 0.91
+  },
+  {
+   "spt": "l08_trawa_06",
+   "rodzina": "l08_trawa",
+   "nazwa": "kępa trawy (SpeedTree)",
+   "ksztalt": "krzak",
+   "rozmiar": 1.08,
+   "promien": 1.18
+  },
+  {
+   "spt": "l08_trawa_07",
+   "rodzina": "l08_trawa",
+   "nazwa": "kępa trawy (SpeedTree)",
+   "ksztalt": "krzak",
+   "rozmiar": 0.88,
+   "promien": 1.19
+  },
+  {
+   "spt": "l08_trawa_08",
+   "rodzina": "l08_trawa",
+   "nazwa": "kępa trawy (SpeedTree)",
+   "ksztalt": "krzak",
+   "rozmiar": 1.2,
+   "promien": 1.27
+  },
+  {
+   "spt": "l08_trawa_09",
+   "rodzina": "l08_trawa",
+   "nazwa": "kępa trawy (SpeedTree)",
+   "ksztalt": "krzak",
+   "rozmiar": 0.8,
+   "promien": 0.55
+  },
+  {
+   "spt": "l08_trawa_10",
+   "rodzina": "l08_trawa",
+   "nazwa": "kępa trawy (SpeedTree)",
+   "ksztalt": "krzak",
+   "rozmiar": 1.06,
+   "promien": 0.92
+  },
+  {
+   "spt": "l08_trawy_01",
+   "rodzina": "l08_trawy",
+   "nazwa": "kępa traw (SpeedTree)",
+   "ksztalt": "krzak",
+   "rozmiar": 0.84,
+   "promien": 2.28
+  },
+  {
+   "spt": "l08_zarosla_01",
+   "rodzina": "l08_zarosla",
+   "nazwa": "zarośla (Kaer Morhen)",
+   "ksztalt": "krzak",
+   "rozmiar": 2.93,
+   "promien": 3.52
+  },
+  {
+   "spt": "l08_zarosla_02",
+   "rodzina": "l08_zarosla",
+   "nazwa": "zarośla (Kaer Morhen)",
+   "ksztalt": "krzak",
+   "rozmiar": 3.06,
+   "promien": 3.38
+  },
+  {
+   "spt": "l08_zarosla_03",
+   "rodzina": "l08_zarosla",
+   "nazwa": "zarośla (Kaer Morhen)",
+   "ksztalt": "krzak",
+   "rozmiar": 2.62,
+   "promien": 3.54
+  },
+  {
+   "spt": "l08_zarosla_04",
+   "rodzina": "l08_zarosla",
+   "nazwa": "zarośla (Kaer Morhen)",
+   "ksztalt": "krzak",
+   "rozmiar": 3.1,
+   "promien": 3.31
+  },
+  {
+   "spt": "l09_drzewo_01",
+   "rodzina": "l09_drzewo",
+   "nazwa": "drzewo liściaste (09)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 18.45,
+   "promien": 8.24
+  },
+  {
+   "spt": "l09_drzewo_02",
+   "rodzina": "l09_drzewo",
+   "nazwa": "drzewo liściaste (09)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 17.39,
+   "promien": 7.67
+  },
+  {
+   "spt": "l09_drzewo_03",
+   "rodzina": "l09_drzewo",
+   "nazwa": "drzewo liściaste (09)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 21.2,
+   "promien": 7.78
+  },
+  {
+   "spt": "l09_drzewo_04",
+   "rodzina": "l09_drzewo",
+   "nazwa": "drzewo liściaste (09)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 19.69,
+   "promien": 8.55
+  },
+  {
+   "spt": "l09_drzewo_05",
+   "rodzina": "l09_drzewo",
+   "nazwa": "drzewo liściaste (09)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 17.67,
+   "promien": 7.18
+  },
+  {
+   "spt": "l09_drzewo_06",
+   "rodzina": "l09_drzewo",
+   "nazwa": "drzewo liściaste (09)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 17.62,
+   "promien": 5.97
+  },
+  {
+   "spt": "l09_drzewo_07",
+   "rodzina": "l09_drzewo",
+   "nazwa": "drzewo liściaste (09)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 17.47,
+   "promien": 5.67
+  },
+  {
+   "spt": "l09_drzewo_08",
+   "rodzina": "l09_drzewo",
+   "nazwa": "drzewo liściaste (09)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 20.36,
+   "promien": 7.29
+  },
+  {
+   "spt": "l09_drzewo_09",
+   "rodzina": "l09_drzewo",
+   "nazwa": "drzewo liściaste (09)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 17.18,
+   "promien": 7.27
+  },
+  {
+   "spt": "l09_drzewo_10",
+   "rodzina": "l09_drzewo",
+   "nazwa": "drzewo liściaste (09)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 17.96,
+   "promien": 6.24
+  },
+  {
+   "spt": "l09_drzewo_11",
+   "rodzina": "l09_drzewo",
+   "nazwa": "drzewo liściaste (09)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 19.6,
+   "promien": 9.41
+  },
+  {
+   "spt": "l09_drzewo_12",
+   "rodzina": "l09_drzewo",
+   "nazwa": "drzewo liściaste (09)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 19.99,
+   "promien": 9.7
+  },
+  {
+   "spt": "l09_drzewo_13",
+   "rodzina": "l09_drzewo",
+   "nazwa": "drzewo liściaste (09)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 18.55,
+   "promien": 7.78
+  },
+  {
+   "spt": "l09_drzewo_14",
+   "rodzina": "l09_drzewo",
+   "nazwa": "drzewo liściaste (09)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 21.69,
+   "promien": 11.38
+  },
+  {
+   "spt": "l09_drzewo_15",
+   "rodzina": "l09_drzewo",
+   "nazwa": "drzewo liściaste (09)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 22.18,
+   "promien": 9.67
+  },
+  {
+   "spt": "l09_drzewo_16",
+   "rodzina": "l09_drzewo",
+   "nazwa": "drzewo liściaste (09)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 20.94,
+   "promien": 10.4
+  },
+  {
+   "spt": "l09_drzewo_17",
+   "rodzina": "l09_drzewo",
+   "nazwa": "drzewo liściaste (09)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 19.13,
+   "promien": 8.39
+  },
+  {
+   "spt": "l09_drzewo_18",
+   "rodzina": "l09_drzewo",
+   "nazwa": "drzewo liściaste (09)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 21.93,
+   "promien": 9.56
+  },
+  {
+   "spt": "l09_drzewo_19",
+   "rodzina": "l09_drzewo",
+   "nazwa": "drzewo liściaste (09)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 23.08,
+   "promien": 10.84
+  },
+  {
+   "spt": "l09_drzewo_20",
+   "rodzina": "l09_drzewo",
+   "nazwa": "drzewo liściaste (09)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 19.7,
+   "promien": 11.25
+  },
+  {
+   "spt": "l09_krzak_01",
+   "rodzina": "l09_krzak",
+   "nazwa": "krzak (09)",
+   "ksztalt": "krzak",
+   "rozmiar": 5.06,
+   "promien": 2.72
+  },
+  {
+   "spt": "l09_krzak_02",
+   "rodzina": "l09_krzak",
+   "nazwa": "krzak (09)",
+   "ksztalt": "krzak",
+   "rozmiar": 3.05,
+   "promien": 1.49
+  },
+  {
+   "spt": "l09_krzak_03",
+   "rodzina": "l09_krzak",
+   "nazwa": "krzak (09)",
+   "ksztalt": "krzak",
+   "rozmiar": 1.27,
+   "promien": 0.64
+  },
+  {
+   "spt": "l09_krzak_04",
+   "rodzina": "l09_krzak",
+   "nazwa": "krzak (09)",
+   "ksztalt": "krzak",
+   "rozmiar": 3.13,
+   "promien": 1.64
+  },
+  {
+   "spt": "l09_krzak_05",
+   "rodzina": "l09_krzak",
+   "nazwa": "krzak (09)",
+   "ksztalt": "krzak",
+   "rozmiar": 3.62,
+   "promien": 1.99
+  },
+  {
+   "spt": "l09_krzak_06",
+   "rodzina": "l09_krzak",
+   "nazwa": "krzak (09)",
+   "ksztalt": "krzak",
+   "rozmiar": 5.04,
+   "promien": 3.54
+  },
+  {
+   "spt": "l09_krzak_07",
+   "rodzina": "l09_krzak",
+   "nazwa": "krzak (09)",
+   "ksztalt": "krzak",
+   "rozmiar": 4.18,
+   "promien": 2.47
+  },
+  {
+   "spt": "l09_krzak_08",
+   "rodzina": "l09_krzak",
+   "nazwa": "krzak (09)",
+   "ksztalt": "krzak",
+   "rozmiar": 7.1,
+   "promien": 4.52
+  },
+  {
+   "spt": "l09_krzak_09",
+   "rodzina": "l09_krzak",
+   "nazwa": "krzak (09)",
+   "ksztalt": "krzak",
+   "rozmiar": 3.71,
+   "promien": 1.78
+  },
+  {
+   "spt": "l09_krzak_10",
+   "rodzina": "l09_krzak",
+   "nazwa": "krzak (09)",
+   "ksztalt": "krzak",
+   "rozmiar": 2.55,
+   "promien": 1.44
+  },
+  {
+   "spt": "l09_krzak_11",
+   "rodzina": "l09_krzak",
+   "nazwa": "krzak (09)",
+   "ksztalt": "krzak",
+   "rozmiar": 2.55,
+   "promien": 1.44
+  },
+  {
+   "spt": "l09_krzak_12",
+   "rodzina": "l09_krzak",
+   "nazwa": "krzak (09)",
+   "ksztalt": "krzak",
+   "rozmiar": 3.45,
+   "promien": 2.16
+  },
+  {
+   "spt": "l09_krzak_13",
+   "rodzina": "l09_krzak",
+   "nazwa": "krzak (09)",
+   "ksztalt": "krzak",
+   "rozmiar": 3.18,
+   "promien": 1.87
+  },
+  {
+   "spt": "l09_krzak_14",
+   "rodzina": "l09_krzak",
+   "nazwa": "krzak (09)",
+   "ksztalt": "krzak",
+   "rozmiar": 2.43,
+   "promien": 1.32
+  },
+  {
+   "spt": "l09_krzak_15",
+   "rodzina": "l09_krzak",
+   "nazwa": "krzak (09)",
+   "ksztalt": "krzak",
+   "rozmiar": 3.19,
+   "promien": 2.07
+  },
+  {
+   "spt": "l17_brzoza_01",
+   "rodzina": "l17_brzoza",
+   "nazwa": "brzoza (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 13.72,
+   "promien": 3.84
+  },
+  {
+   "spt": "l17_brzoza_02",
+   "rodzina": "l17_brzoza",
+   "nazwa": "brzoza (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 12.37,
+   "promien": 4.43
+  },
+  {
+   "spt": "l17_brzoza_03",
+   "rodzina": "l17_brzoza",
+   "nazwa": "brzoza (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 12.97,
+   "promien": 4.14
+  },
+  {
+   "spt": "l17_brzoza_04",
+   "rodzina": "l17_brzoza",
+   "nazwa": "brzoza (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 12.87,
+   "promien": 4.0
+  },
+  {
+   "spt": "l17_brzoza_05",
+   "rodzina": "l17_brzoza",
+   "nazwa": "brzoza (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 13.13,
+   "promien": 5.62
+  },
+  {
+   "spt": "l17_brzoza_06",
+   "rodzina": "l17_brzoza",
+   "nazwa": "brzoza (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 12.19,
+   "promien": 5.23
+  },
+  {
+   "spt": "l17_brzoza_07",
+   "rodzina": "l17_brzoza",
+   "nazwa": "brzoza (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 12.32,
+   "promien": 4.7
+  },
+  {
+   "spt": "l17_brzoza_08",
+   "rodzina": "l17_brzoza",
+   "nazwa": "brzoza (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 13.54,
+   "promien": 3.66
+  },
+  {
+   "spt": "l17_brzoza_09",
+   "rodzina": "l17_brzoza",
+   "nazwa": "brzoza (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 13.15,
+   "promien": 4.91
+  },
+  {
+   "spt": "l17_brzoza_10",
+   "rodzina": "l17_brzoza",
+   "nazwa": "brzoza (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 13.82,
+   "promien": 4.4
+  },
+  {
+   "spt": "l17_brzoza_m_01",
+   "rodzina": "l17_brzoza_m",
+   "nazwa": "brzoza młoda (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 4.26,
+   "promien": 2.46
+  },
+  {
+   "spt": "l17_brzoza_m_02",
+   "rodzina": "l17_brzoza_m",
+   "nazwa": "brzoza młoda (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 4.45,
+   "promien": 1.77
+  },
+  {
+   "spt": "l17_brzoza_m_03",
+   "rodzina": "l17_brzoza_m",
+   "nazwa": "brzoza młoda (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 4.67,
+   "promien": 1.6
+  },
+  {
+   "spt": "l17_brzoza_m_04",
+   "rodzina": "l17_brzoza_m",
+   "nazwa": "brzoza młoda (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 5.0,
+   "promien": 1.43
+  },
+  {
+   "spt": "l17_brzoza_m_05",
+   "rodzina": "l17_brzoza_m",
+   "nazwa": "brzoza młoda (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 4.73,
+   "promien": 2.1
+  },
+  {
+   "spt": "l17_brzoza_m_06",
+   "rodzina": "l17_brzoza_m",
+   "nazwa": "brzoza młoda (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 3.09,
+   "promien": 1.16
+  },
+  {
+   "spt": "l17_brzoza_m_07",
+   "rodzina": "l17_brzoza_m",
+   "nazwa": "brzoza młoda (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 3.2,
+   "promien": 1.04
+  },
+  {
+   "spt": "l17_brzoza_m_08",
+   "rodzina": "l17_brzoza_m",
+   "nazwa": "brzoza młoda (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 4.03,
+   "promien": 1.57
+  },
+  {
+   "spt": "l17_brzoza_m_09",
+   "rodzina": "l17_brzoza_m",
+   "nazwa": "brzoza młoda (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 3.09,
+   "promien": 1.0
+  },
+  {
+   "spt": "l17_brzoza_m_10",
+   "rodzina": "l17_brzoza_m",
+   "nazwa": "brzoza młoda (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 3.65,
+   "promien": 1.49
+  },
+  {
+   "spt": "l17_brzozziel_01",
+   "rodzina": "l17_brzozziel",
+   "nazwa": "brzoza zielona (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 12.57,
+   "promien": 4.64
+  },
+  {
+   "spt": "l17_brzozziel_02",
+   "rodzina": "l17_brzozziel",
+   "nazwa": "brzoza zielona (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 13.05,
+   "promien": 4.59
+  },
+  {
+   "spt": "l17_brzozziel_03",
+   "rodzina": "l17_brzozziel",
+   "nazwa": "brzoza zielona (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 12.74,
+   "promien": 4.17
+  },
+  {
+   "spt": "l17_brzozziel_04",
+   "rodzina": "l17_brzozziel",
+   "nazwa": "brzoza zielona (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 14.18,
+   "promien": 4.17
+  },
+  {
+   "spt": "l17_brzozziel_05",
+   "rodzina": "l17_brzozziel",
+   "nazwa": "brzoza zielona (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 13.14,
+   "promien": 4.91
+  },
+  {
+   "spt": "l17_drzewko_01",
+   "rodzina": "l17_drzewko",
+   "nazwa": "drzewko (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 15.07,
+   "promien": 6.77
+  },
+  {
+   "spt": "l17_drzewko_02",
+   "rodzina": "l17_drzewko",
+   "nazwa": "drzewko (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 14.18,
+   "promien": 5.88
+  },
+  {
+   "spt": "l17_drzewko_03",
+   "rodzina": "l17_drzewko",
+   "nazwa": "drzewko (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 15.39,
+   "promien": 6.8
+  },
+  {
+   "spt": "l17_drzewko_04",
+   "rodzina": "l17_drzewko",
+   "nazwa": "drzewko (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 12.59,
+   "promien": 5.61
+  },
+  {
+   "spt": "l17_drzewko_05",
+   "rodzina": "l17_drzewko",
+   "nazwa": "drzewko (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 13.76,
+   "promien": 6.64
+  },
+  {
+   "spt": "l17_drzewo_01",
+   "rodzina": "l17_drzewo",
+   "nazwa": "drzewo liściaste (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 20.85,
+   "promien": 8.69
+  },
+  {
+   "spt": "l17_drzewo_02",
+   "rodzina": "l17_drzewo",
+   "nazwa": "drzewo liściaste (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 21.69,
+   "promien": 9.22
+  },
+  {
+   "spt": "l17_drzewo_03",
+   "rodzina": "l17_drzewo",
+   "nazwa": "drzewo liściaste (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 17.13,
+   "promien": 7.5
+  },
+  {
+   "spt": "l17_drzewo_04",
+   "rodzina": "l17_drzewo",
+   "nazwa": "drzewo liściaste (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 17.14,
+   "promien": 6.67
+  },
+  {
+   "spt": "l17_drzewo_05",
+   "rodzina": "l17_drzewo",
+   "nazwa": "drzewo liściaste (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 19.24,
+   "promien": 7.99
+  },
+  {
+   "spt": "l17_drzewo_06",
+   "rodzina": "l17_drzewo",
+   "nazwa": "drzewo liściaste (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 16.69,
+   "promien": 7.61
+  },
+  {
+   "spt": "l17_drzewo_07",
+   "rodzina": "l17_drzewo",
+   "nazwa": "drzewo liściaste (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 18.13,
+   "promien": 7.09
+  },
+  {
+   "spt": "l17_drzewo_08",
+   "rodzina": "l17_drzewo",
+   "nazwa": "drzewo liściaste (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 17.91,
+   "promien": 7.22
+  },
+  {
+   "spt": "l17_drzewo_09",
+   "rodzina": "l17_drzewo",
+   "nazwa": "drzewo liściaste (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 18.47,
+   "promien": 8.53
+  },
+  {
+   "spt": "l17_drzewo_10",
+   "rodzina": "l17_drzewo",
+   "nazwa": "drzewo liściaste (17)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 18.89,
+   "promien": 7.8
+  },
+  {
+   "spt": "l17_krzak_01",
+   "rodzina": "l17_krzak",
+   "nazwa": "krzak (17)",
+   "ksztalt": "krzak",
+   "rozmiar": 3.61,
+   "promien": 1.74
+  },
+  {
+   "spt": "l17_krzak_02",
+   "rodzina": "l17_krzak",
+   "nazwa": "krzak (17)",
+   "ksztalt": "krzak",
+   "rozmiar": 3.44,
+   "promien": 1.88
+  },
+  {
+   "spt": "l17_krzak_03",
+   "rodzina": "l17_krzak",
+   "nazwa": "krzak (17)",
+   "ksztalt": "krzak",
+   "rozmiar": 4.14,
+   "promien": 2.13
+  },
+  {
+   "spt": "l17_krzak_04",
+   "rodzina": "l17_krzak",
+   "nazwa": "krzak (17)",
+   "ksztalt": "krzak",
+   "rozmiar": 4.49,
+   "promien": 1.96
+  },
+  {
+   "spt": "l17_krzak_05",
+   "rodzina": "l17_krzak",
+   "nazwa": "krzak (17)",
+   "ksztalt": "krzak",
+   "rozmiar": 4.46,
+   "promien": 2.23
+  },
+  {
+   "spt": "l17_krzak_06",
+   "rodzina": "l17_krzak",
+   "nazwa": "krzak (17)",
+   "ksztalt": "krzak",
+   "rozmiar": 4.32,
+   "promien": 2.18
+  },
+  {
+   "spt": "l17_krzak_07",
+   "rodzina": "l17_krzak",
+   "nazwa": "krzak (17)",
+   "ksztalt": "krzak",
+   "rozmiar": 5.0,
+   "promien": 2.44
+  },
+  {
+   "spt": "l17_krzak_08",
+   "rodzina": "l17_krzak",
+   "nazwa": "krzak (17)",
+   "ksztalt": "krzak",
+   "rozmiar": 4.88,
+   "promien": 2.66
+  },
+  {
+   "spt": "l17_krzak_09",
+   "rodzina": "l17_krzak",
+   "nazwa": "krzak (17)",
+   "ksztalt": "krzak",
+   "rozmiar": 4.41,
+   "promien": 1.9
+  },
+  {
+   "spt": "l17_krzak_10",
+   "rodzina": "l17_krzak",
+   "nazwa": "krzak (17)",
+   "ksztalt": "krzak",
+   "rozmiar": 3.84,
+   "promien": 1.87
+  },
+  {
+   "spt": "l22_drzewo_01",
+   "rodzina": "l22_drzewo",
+   "nazwa": "drzewo (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 12.57,
+   "promien": 6.62
+  },
+  {
+   "spt": "l22_drzewo_02",
+   "rodzina": "l22_drzewo",
+   "nazwa": "drzewo (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 10.53,
+   "promien": 3.41
+  },
+  {
+   "spt": "l22_drzewo_03",
+   "rodzina": "l22_drzewo",
+   "nazwa": "drzewo (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 11.19,
+   "promien": 3.63
+  },
+  {
+   "spt": "l22_drzewo_04",
+   "rodzina": "l22_drzewo",
+   "nazwa": "drzewo (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 15.32,
+   "promien": 4.32
+  },
+  {
+   "spt": "l22_drzewo_05",
+   "rodzina": "l22_drzewo",
+   "nazwa": "drzewo (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 11.2,
+   "promien": 4.99
+  },
+  {
+   "spt": "l22_drzewo_06",
+   "rodzina": "l22_drzewo",
+   "nazwa": "drzewo (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 10.93,
+   "promien": 3.7
+  },
+  {
+   "spt": "l22_drzewo_07",
+   "rodzina": "l22_drzewo",
+   "nazwa": "drzewo (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 13.03,
+   "promien": 10.07
+  },
+  {
+   "spt": "l22_drzewo_08",
+   "rodzina": "l22_drzewo",
+   "nazwa": "drzewo (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 8.14,
+   "promien": 3.52
+  },
+  {
+   "spt": "l22_drzewo_09",
+   "rodzina": "l22_drzewo",
+   "nazwa": "drzewo (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 13.81,
+   "promien": 5.76
+  },
+  {
+   "spt": "l22_drzewo_10",
+   "rodzina": "l22_drzewo",
+   "nazwa": "drzewo (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 14.19,
+   "promien": 3.68
+  },
+  {
+   "spt": "l22_drzewo_11",
+   "rodzina": "l22_drzewo",
+   "nazwa": "drzewo (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 11.74,
+   "promien": 3.18
+  },
+  {
+   "spt": "l22_drzewo_12",
+   "rodzina": "l22_drzewo",
+   "nazwa": "drzewo (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 11.2,
+   "promien": 4.99
+  },
+  {
+   "spt": "l22_drzewo_13",
+   "rodzina": "l22_drzewo",
+   "nazwa": "drzewo (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 12.5,
+   "promien": 2.24
+  },
+  {
+   "spt": "l22_drzewo_14",
+   "rodzina": "l22_drzewo",
+   "nazwa": "drzewo (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 14.37,
+   "promien": 3.66
+  },
+  {
+   "spt": "l22_drzewo_15",
+   "rodzina": "l22_drzewo",
+   "nazwa": "drzewo (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 5.82,
+   "promien": 5.88
+  },
+  {
+   "spt": "l22_drzewo_16",
+   "rodzina": "l22_drzewo",
+   "nazwa": "drzewo (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 14.91,
+   "promien": 3.02
+  },
+  {
+   "spt": "l22_drzewo_17",
+   "rodzina": "l22_drzewo",
+   "nazwa": "drzewo (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 2.5,
+   "promien": 1.55
+  },
+  {
+   "spt": "l22_drzewo_18",
+   "rodzina": "l22_drzewo",
+   "nazwa": "drzewo (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 7.31,
+   "promien": 8.9
+  },
+  {
+   "spt": "l22_drzewo_19",
+   "rodzina": "l22_drzewo",
+   "nazwa": "drzewo (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 16.1,
+   "promien": 4.28
+  },
+  {
+   "spt": "l22_drzewo_20",
+   "rodzina": "l22_drzewo",
+   "nazwa": "drzewo (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 8.79,
+   "promien": 4.37
+  },
+  {
+   "spt": "l22_karlowate_01",
+   "rodzina": "l22_karlowate",
+   "nazwa": "drzewo karłowate (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 4.82,
+   "promien": 4.87
+  },
+  {
+   "spt": "l22_karlowate_02",
+   "rodzina": "l22_karlowate",
+   "nazwa": "drzewo karłowate (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 3.22,
+   "promien": 4.04
+  },
+  {
+   "spt": "l22_karlowate_03",
+   "rodzina": "l22_karlowate",
+   "nazwa": "drzewo karłowate (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 8.87,
+   "promien": 5.41
+  },
+  {
+   "spt": "l22_karlowate_04",
+   "rodzina": "l22_karlowate",
+   "nazwa": "drzewo karłowate (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 0.25,
+   "promien": 3.66
+  },
+  {
+   "spt": "l22_karlowate_05",
+   "rodzina": "l22_karlowate",
+   "nazwa": "drzewo karłowate (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 0.23,
+   "promien": 3.24
+  },
+  {
+   "spt": "l22_karlowate_06",
+   "rodzina": "l22_karlowate",
+   "nazwa": "drzewo karłowate (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 0.41,
+   "promien": 5.79
+  },
+  {
+   "spt": "l22_karlowate_07",
+   "rodzina": "l22_karlowate",
+   "nazwa": "drzewo karłowate (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 6.65,
+   "promien": 5.85
+  },
+  {
+   "spt": "l22_karlowate_08",
+   "rodzina": "l22_karlowate",
+   "nazwa": "drzewo karłowate (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 6.32,
+   "promien": 6.06
+  },
+  {
+   "spt": "l22_karlowate_09",
+   "rodzina": "l22_karlowate",
+   "nazwa": "drzewo karłowate (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 0.46,
+   "promien": 5.3
+  },
+  {
+   "spt": "l22_karlowate_10",
+   "rodzina": "l22_karlowate",
+   "nazwa": "drzewo karłowate (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 5.32,
+   "promien": 2.47
+  },
+  {
+   "spt": "l22_karlowate_11",
+   "rodzina": "l22_karlowate",
+   "nazwa": "drzewo karłowate (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 5.62,
+   "promien": 3.99
+  },
+  {
+   "spt": "l22_karlowate_12",
+   "rodzina": "l22_karlowate",
+   "nazwa": "drzewo karłowate (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 7.99,
+   "promien": 3.35
+  },
+  {
+   "spt": "l22_karlowate_13",
+   "rodzina": "l22_karlowate",
+   "nazwa": "drzewo karłowate (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 0.21,
+   "promien": 2.34
+  },
+  {
+   "spt": "l22_karlowate_14",
+   "rodzina": "l22_karlowate",
+   "nazwa": "drzewo karłowate (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 5.87,
+   "promien": 3.4
+  },
+  {
+   "spt": "l22_karlowate_15",
+   "rodzina": "l22_karlowate",
+   "nazwa": "drzewo karłowate (22)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 5.94,
+   "promien": 3.91
+  },
+  {
+   "spt": "l24_brzoza_01",
+   "rodzina": "l24_brzoza",
+   "nazwa": "brzoza (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 13.72,
+   "promien": 3.84
+  },
+  {
+   "spt": "l24_brzoza_02",
+   "rodzina": "l24_brzoza",
+   "nazwa": "brzoza (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 12.37,
+   "promien": 4.43
+  },
+  {
+   "spt": "l24_brzoza_03",
+   "rodzina": "l24_brzoza",
+   "nazwa": "brzoza (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 12.97,
+   "promien": 4.14
+  },
+  {
+   "spt": "l24_brzoza_04",
+   "rodzina": "l24_brzoza",
+   "nazwa": "brzoza (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 12.87,
+   "promien": 4.0
+  },
+  {
+   "spt": "l24_brzoza_05",
+   "rodzina": "l24_brzoza",
+   "nazwa": "brzoza (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 13.13,
+   "promien": 5.62
+  },
+  {
+   "spt": "l24_brzoza_06",
+   "rodzina": "l24_brzoza",
+   "nazwa": "brzoza (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 12.19,
+   "promien": 5.23
+  },
+  {
+   "spt": "l24_brzoza_07",
+   "rodzina": "l24_brzoza",
+   "nazwa": "brzoza (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 12.32,
+   "promien": 4.7
+  },
+  {
+   "spt": "l24_brzoza_08",
+   "rodzina": "l24_brzoza",
+   "nazwa": "brzoza (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 13.54,
+   "promien": 3.66
+  },
+  {
+   "spt": "l24_brzoza_09",
+   "rodzina": "l24_brzoza",
+   "nazwa": "brzoza (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 13.15,
+   "promien": 4.91
+  },
+  {
+   "spt": "l24_brzoza_10",
+   "rodzina": "l24_brzoza",
+   "nazwa": "brzoza (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 13.82,
+   "promien": 4.4
+  },
+  {
+   "spt": "l24_brzoza_m_01",
+   "rodzina": "l24_brzoza_m",
+   "nazwa": "brzoza młoda (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 4.26,
+   "promien": 2.46
+  },
+  {
+   "spt": "l24_brzoza_m_02",
+   "rodzina": "l24_brzoza_m",
+   "nazwa": "brzoza młoda (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 4.45,
+   "promien": 1.77
+  },
+  {
+   "spt": "l24_brzoza_m_03",
+   "rodzina": "l24_brzoza_m",
+   "nazwa": "brzoza młoda (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 4.67,
+   "promien": 1.6
+  },
+  {
+   "spt": "l24_brzoza_m_04",
+   "rodzina": "l24_brzoza_m",
+   "nazwa": "brzoza młoda (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 5.0,
+   "promien": 1.43
+  },
+  {
+   "spt": "l24_brzoza_m_05",
+   "rodzina": "l24_brzoza_m",
+   "nazwa": "brzoza młoda (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 4.73,
+   "promien": 2.1
+  },
+  {
+   "spt": "l24_brzoza_m_06",
+   "rodzina": "l24_brzoza_m",
+   "nazwa": "brzoza młoda (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 3.09,
+   "promien": 1.16
+  },
+  {
+   "spt": "l24_brzoza_m_07",
+   "rodzina": "l24_brzoza_m",
+   "nazwa": "brzoza młoda (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 3.2,
+   "promien": 1.04
+  },
+  {
+   "spt": "l24_brzoza_m_08",
+   "rodzina": "l24_brzoza_m",
+   "nazwa": "brzoza młoda (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 4.03,
+   "promien": 1.57
+  },
+  {
+   "spt": "l24_brzoza_m_09",
+   "rodzina": "l24_brzoza_m",
+   "nazwa": "brzoza młoda (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 3.09,
+   "promien": 1.0
+  },
+  {
+   "spt": "l24_brzoza_m_10",
+   "rodzina": "l24_brzoza_m",
+   "nazwa": "brzoza młoda (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 3.65,
+   "promien": 1.49
+  },
+  {
+   "spt": "l24_brzozziel_01",
+   "rodzina": "l24_brzozziel",
+   "nazwa": "brzoza zielona (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 12.57,
+   "promien": 4.64
+  },
+  {
+   "spt": "l24_brzozziel_02",
+   "rodzina": "l24_brzozziel",
+   "nazwa": "brzoza zielona (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 13.05,
+   "promien": 4.59
+  },
+  {
+   "spt": "l24_brzozziel_03",
+   "rodzina": "l24_brzozziel",
+   "nazwa": "brzoza zielona (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 12.74,
+   "promien": 4.17
+  },
+  {
+   "spt": "l24_brzozziel_04",
+   "rodzina": "l24_brzozziel",
+   "nazwa": "brzoza zielona (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 14.18,
+   "promien": 4.17
+  },
+  {
+   "spt": "l24_brzozziel_05",
+   "rodzina": "l24_brzozziel",
+   "nazwa": "brzoza zielona (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 13.14,
+   "promien": 4.91
+  },
+  {
+   "spt": "l24_drzewko_01",
+   "rodzina": "l24_drzewko",
+   "nazwa": "drzewko (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 15.07,
+   "promien": 6.77
+  },
+  {
+   "spt": "l24_drzewko_02",
+   "rodzina": "l24_drzewko",
+   "nazwa": "drzewko (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 14.18,
+   "promien": 5.88
+  },
+  {
+   "spt": "l24_drzewko_03",
+   "rodzina": "l24_drzewko",
+   "nazwa": "drzewko (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 15.39,
+   "promien": 6.8
+  },
+  {
+   "spt": "l24_drzewko_04",
+   "rodzina": "l24_drzewko",
+   "nazwa": "drzewko (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 12.59,
+   "promien": 5.61
+  },
+  {
+   "spt": "l24_drzewko_05",
+   "rodzina": "l24_drzewko",
+   "nazwa": "drzewko (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 13.76,
+   "promien": 6.64
+  },
+  {
+   "spt": "l24_drzewo_01",
+   "rodzina": "l24_drzewo",
+   "nazwa": "drzewo liściaste (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 20.85,
+   "promien": 8.69
+  },
+  {
+   "spt": "l24_drzewo_02",
+   "rodzina": "l24_drzewo",
+   "nazwa": "drzewo liściaste (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 21.69,
+   "promien": 9.22
+  },
+  {
+   "spt": "l24_drzewo_03",
+   "rodzina": "l24_drzewo",
+   "nazwa": "drzewo liściaste (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 17.13,
+   "promien": 7.5
+  },
+  {
+   "spt": "l24_drzewo_04",
+   "rodzina": "l24_drzewo",
+   "nazwa": "drzewo liściaste (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 17.14,
+   "promien": 6.67
+  },
+  {
+   "spt": "l24_drzewo_05",
+   "rodzina": "l24_drzewo",
+   "nazwa": "drzewo liściaste (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 19.24,
+   "promien": 7.99
+  },
+  {
+   "spt": "l24_drzewo_06",
+   "rodzina": "l24_drzewo",
+   "nazwa": "drzewo liściaste (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 16.69,
+   "promien": 7.61
+  },
+  {
+   "spt": "l24_drzewo_07",
+   "rodzina": "l24_drzewo",
+   "nazwa": "drzewo liściaste (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 18.13,
+   "promien": 7.09
+  },
+  {
+   "spt": "l24_drzewo_08",
+   "rodzina": "l24_drzewo",
+   "nazwa": "drzewo liściaste (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 17.91,
+   "promien": 7.22
+  },
+  {
+   "spt": "l24_drzewo_09",
+   "rodzina": "l24_drzewo",
+   "nazwa": "drzewo liściaste (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 18.47,
+   "promien": 8.53
+  },
+  {
+   "spt": "l24_drzewo_10",
+   "rodzina": "l24_drzewo",
+   "nazwa": "drzewo liściaste (24)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 18.89,
+   "promien": 7.8
+  },
+  {
+   "spt": "l24_krzak_01",
+   "rodzina": "l24_krzak",
+   "nazwa": "krzak (24)",
+   "ksztalt": "krzak",
+   "rozmiar": 3.61,
+   "promien": 1.74
+  },
+  {
+   "spt": "l24_krzak_02",
+   "rodzina": "l24_krzak",
+   "nazwa": "krzak (24)",
+   "ksztalt": "krzak",
+   "rozmiar": 3.44,
+   "promien": 1.88
+  },
+  {
+   "spt": "l24_krzak_03",
+   "rodzina": "l24_krzak",
+   "nazwa": "krzak (24)",
+   "ksztalt": "krzak",
+   "rozmiar": 4.14,
+   "promien": 2.13
+  },
+  {
+   "spt": "l24_krzak_04",
+   "rodzina": "l24_krzak",
+   "nazwa": "krzak (24)",
+   "ksztalt": "krzak",
+   "rozmiar": 4.49,
+   "promien": 1.96
+  },
+  {
+   "spt": "l24_krzak_05",
+   "rodzina": "l24_krzak",
+   "nazwa": "krzak (24)",
+   "ksztalt": "krzak",
+   "rozmiar": 4.49,
+   "promien": 2.22
+  },
+  {
+   "spt": "l24_krzak_06",
+   "rodzina": "l24_krzak",
+   "nazwa": "krzak (24)",
+   "ksztalt": "krzak",
+   "rozmiar": 4.32,
+   "promien": 2.18
+  },
+  {
+   "spt": "l24_krzak_07",
+   "rodzina": "l24_krzak",
+   "nazwa": "krzak (24)",
+   "ksztalt": "krzak",
+   "rozmiar": 5.0,
+   "promien": 2.44
+  },
+  {
+   "spt": "l24_krzak_08",
+   "rodzina": "l24_krzak",
+   "nazwa": "krzak (24)",
+   "ksztalt": "krzak",
+   "rozmiar": 4.88,
+   "promien": 2.66
+  },
+  {
+   "spt": "l24_krzak_09",
+   "rodzina": "l24_krzak",
+   "nazwa": "krzak (24)",
+   "ksztalt": "krzak",
+   "rozmiar": 4.41,
+   "promien": 1.9
+  },
+  {
+   "spt": "l24_krzak_10",
+   "rodzina": "l24_krzak",
+   "nazwa": "krzak (24)",
+   "ksztalt": "krzak",
+   "rozmiar": 3.84,
+   "promien": 1.87
+  },
+  {
+   "spt": "l25_drz_grube01",
+   "rodzina": "l25_drz_grube",
+   "nazwa": "grube drzewo (bagna, 25)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 17.61,
+   "promien": 4.75
+  },
+  {
+   "spt": "l25_drz_grube02",
+   "rodzina": "l25_drz_grube",
+   "nazwa": "grube drzewo (bagna, 25)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 17.92,
+   "promien": 4.6
+  },
+  {
+   "spt": "l25_drzewko_01",
+   "rodzina": "l25_drzewko",
+   "nazwa": "drzewko (bagna, 25)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 9.11,
+   "promien": 2.62
+  },
+  {
+   "spt": "l25_drzewko_02",
+   "rodzina": "l25_drzewko",
+   "nazwa": "drzewko (bagna, 25)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 12.03,
+   "promien": 6.24
+  },
+  {
+   "spt": "l25_drzewko_03",
+   "rodzina": "l25_drzewko",
+   "nazwa": "drzewko (bagna, 25)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 7.75,
+   "promien": 2.93
+  },
+  {
+   "spt": "l25_drzewo_01",
+   "rodzina": "l25_drzewo",
+   "nazwa": "drzewo (bagna, 25)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 17.07,
+   "promien": 4.48
+  },
+  {
+   "spt": "l25_drzewo_02",
+   "rodzina": "l25_drzewo",
+   "nazwa": "drzewo (bagna, 25)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 16.43,
+   "promien": 5.21
+  },
+  {
+   "spt": "l25_drzewo_03",
+   "rodzina": "l25_drzewo",
+   "nazwa": "drzewo (bagna, 25)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 12.35,
+   "promien": 4.14
+  },
+  {
+   "spt": "l25_drzewo_04",
+   "rodzina": "l25_drzewo",
+   "nazwa": "drzewo (bagna, 25)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 20.48,
+   "promien": 13.75
+  },
+  {
+   "spt": "l25_drzewo_05",
+   "rodzina": "l25_drzewo",
+   "nazwa": "drzewo (bagna, 25)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 21.29,
+   "promien": 6.28
+  },
+  {
+   "spt": "l25_drzewo_06",
+   "rodzina": "l25_drzewo",
+   "nazwa": "drzewo (bagna, 25)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 15.12,
+   "promien": 3.86
+  },
+  {
+   "spt": "l25_drzewo_07",
+   "rodzina": "l25_drzewo",
+   "nazwa": "drzewo (bagna, 25)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 16.45,
+   "promien": 5.47
+  },
+  {
+   "spt": "l25_drzewo_08",
+   "rodzina": "l25_drzewo",
+   "nazwa": "drzewo (bagna, 25)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 15.54,
+   "promien": 6.19
+  },
+  {
+   "spt": "l25_drzewo_09",
+   "rodzina": "l25_drzewo",
+   "nazwa": "drzewo (bagna, 25)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 19.19,
+   "promien": 10.69
+  },
+  {
+   "spt": "l25_krzak_01",
+   "rodzina": "l25_krzak",
+   "nazwa": "krzak (bagna, 25)",
+   "ksztalt": "krzak",
+   "rozmiar": 9.56,
+   "promien": 4.13
+  },
+  {
+   "spt": "l25_krzak_02",
+   "rodzina": "l25_krzak",
+   "nazwa": "krzak (bagna, 25)",
+   "ksztalt": "krzak",
+   "rozmiar": 3.18,
+   "promien": 1.15
+  },
+  {
+   "spt": "l25_krzak_03",
+   "rodzina": "l25_krzak",
+   "nazwa": "krzak (bagna, 25)",
+   "ksztalt": "krzak",
+   "rozmiar": 4.36,
+   "promien": 1.59
+  },
+  {
+   "spt": "l25_krzak_04",
+   "rodzina": "l25_krzak",
+   "nazwa": "krzak (bagna, 25)",
+   "ksztalt": "krzak",
+   "rozmiar": 7.48,
+   "promien": 1.68
+  },
+  {
+   "spt": "l25_krzak_05",
+   "rodzina": "l25_krzak",
+   "nazwa": "krzak (bagna, 25)",
+   "ksztalt": "krzak",
+   "rozmiar": 3.16,
+   "promien": 1.37
+  },
+  {
+   "spt": "l25_krzak_06",
+   "rodzina": "l25_krzak",
+   "nazwa": "krzak (bagna, 25)",
+   "ksztalt": "krzak",
+   "rozmiar": 6.51,
+   "promien": 4.36
+  },
+  {
+   "spt": "l25_krzak_07",
+   "rodzina": "l25_krzak",
+   "nazwa": "krzak (bagna, 25)",
+   "ksztalt": "krzak",
+   "rozmiar": 9.11,
+   "promien": 2.19
+  },
+  {
+   "spt": "l25_krzak_08",
+   "rodzina": "l25_krzak",
+   "nazwa": "krzak (bagna, 25)",
+   "ksztalt": "krzak",
+   "rozmiar": 8.79,
+   "promien": 1.69
+  },
+  {
+   "spt": "l25_krzak_09",
+   "rodzina": "l25_krzak",
+   "nazwa": "krzak (bagna, 25)",
+   "ksztalt": "krzak",
+   "rozmiar": 6.51,
+   "promien": 4.36
+  },
+  {
+   "spt": "l25_krzak_10",
+   "rodzina": "l25_krzak",
+   "nazwa": "krzak (bagna, 25)",
+   "ksztalt": "krzak",
+   "rozmiar": 5.48,
+   "promien": 2.07
+  },
+  {
+   "spt": "l25_krzak_11",
+   "rodzina": "l25_krzak",
+   "nazwa": "krzak (bagna, 25)",
+   "ksztalt": "krzak",
+   "rozmiar": 5.28,
+   "promien": 4.46
+  },
+  {
+   "spt": "l25_krzak_12",
+   "rodzina": "l25_krzak",
+   "nazwa": "krzak (bagna, 25)",
+   "ksztalt": "krzak",
+   "rozmiar": 6.51,
+   "promien": 4.36
+  },
+  {
+   "spt": "l25_krzakiblok01",
+   "rodzina": "l25_krzakiblok",
+   "nazwa": "blok krzaków (25)",
+   "ksztalt": "krzak",
+   "rozmiar": 5.28,
+   "promien": 4.46
+  },
+  {
+   "spt": "ob_bush01",
+   "rodzina": "ob_bush",
+   "nazwa": "krzak z kwiatami (ob_bush)",
+   "ksztalt": "krzak",
+   "rozmiar": 1.84,
+   "promien": 1.72
+  },
+  {
+   "spt": "ob_bush03",
+   "rodzina": "ob_bush",
+   "nazwa": "krzak z kwiatami (ob_bush)",
+   "ksztalt": "krzak",
+   "rozmiar": 1.88,
+   "promien": 1.94
+  },
+  {
+   "spt": "ob_bush08",
+   "rodzina": "ob_bush",
+   "nazwa": "krzak z kwiatami (ob_bush)",
+   "ksztalt": "krzak",
+   "rozmiar": 1.88,
+   "promien": 1.94
+  },
+  {
+   "spt": "ob_bush12",
+   "rodzina": "ob_bush",
+   "nazwa": "krzak z kwiatami (ob_bush)",
+   "ksztalt": "krzak",
+   "rozmiar": 1.91,
+   "promien": 1.98
+  },
+  {
+   "spt": "ob_bush14",
+   "rodzina": "ob_bush",
+   "nazwa": "krzak z kwiatami (ob_bush)",
+   "ksztalt": "krzak",
+   "rozmiar": 3.29,
+   "promien": 2.2
+  },
+  {
+   "spt": "ob_bush16",
+   "rodzina": "ob_bush",
+   "nazwa": "krzak z kwiatami (ob_bush)",
+   "ksztalt": "krzak",
+   "rozmiar": 2.65,
+   "promien": 2.11
+  },
+  {
+   "spt": "po_01",
+   "rodzina": "po",
+   "nazwa": "wiąz (po)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 18.53,
+   "promien": 5.51
+  },
+  {
+   "spt": "po_02",
+   "rodzina": "po",
+   "nazwa": "wiąz (po)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 19.12,
+   "promien": 4.38
+  },
+  {
+   "spt": "po_03",
+   "rodzina": "po",
+   "nazwa": "wiąz (po)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 20.47,
+   "promien": 5.85
+  },
+  {
+   "spt": "po_04",
+   "rodzina": "po",
+   "nazwa": "wiąz (po)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 10.89,
+   "promien": 4.92
+  },
+  {
+   "spt": "pop_01",
+   "rodzina": "pop",
+   "nazwa": "drzewo „pop” (wiąz)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 5.96,
+   "promien": 8.93
+  },
+  {
+   "spt": "pop_02",
+   "rodzina": "pop",
+   "nazwa": "drzewo „pop” (wiąz)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 8.29,
+   "promien": 9.27
+  },
+  {
+   "spt": "pop_03",
+   "rodzina": "pop",
+   "nazwa": "drzewo „pop” (wiąz)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 10.01,
+   "promien": 9.21
+  },
+  {
+   "spt": "pop_04",
+   "rodzina": "pop",
+   "nazwa": "drzewo „pop” (wiąz)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 7.7,
+   "promien": 9.33
+  },
+  {
+   "spt": "pop_05",
+   "rodzina": "pop",
+   "nazwa": "drzewo „pop” (wiąz)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 3.47,
+   "promien": 3.02
+  },
+  {
+   "spt": "pop_06",
+   "rodzina": "pop",
+   "nazwa": "drzewo „pop” (wiąz)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 6.02,
+   "promien": 4.21
+  },
+  {
+   "spt": "pop_07",
+   "rodzina": "pop",
+   "nazwa": "drzewo „pop” (wiąz)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 6.0,
+   "promien": 5.22
+  },
+  {
+   "spt": "pop_08",
+   "rodzina": "pop",
+   "nazwa": "drzewo „pop” (wiąz)",
+   "ksztalt": "lisciaste",
+   "rozmiar": 6.98,
+   "promien": 6.27
+  },
+  {
+   "spt": "rb_01",
+   "rodzina": "rb",
+   "nazwa": "dzika jabłoń",
+   "ksztalt": "lisciaste",
+   "rozmiar": 13.47,
+   "promien": 5.86
+  },
+  {
+   "spt": "rb_02",
+   "rodzina": "rb",
+   "nazwa": "dzika jabłoń",
+   "ksztalt": "lisciaste",
+   "rozmiar": 17.13,
+   "promien": 7.75
+  },
+  {
+   "spt": "rb_03",
+   "rodzina": "rb",
+   "nazwa": "dzika jabłoń",
+   "ksztalt": "lisciaste",
+   "rozmiar": 16.84,
+   "promien": 7.75
+  },
+  {
+   "spt": "rb_04",
+   "rodzina": "rb",
+   "nazwa": "dzika jabłoń",
+   "ksztalt": "lisciaste",
+   "rozmiar": 16.57,
+   "promien": 7.11
+  },
+  {
+   "spt": "sosna_01",
+   "rodzina": "sosna",
+   "nazwa": "sosna (jodła Douglasa)",
+   "ksztalt": "iglaste",
+   "rozmiar": 24.1,
+   "promien": 6.38
+  },
+  {
+   "spt": "sosna_02",
+   "rodzina": "sosna",
+   "nazwa": "sosna (jodła Douglasa)",
+   "ksztalt": "iglaste",
+   "rozmiar": 19.62,
+   "promien": 6.64
+  },
+  {
+   "spt": "sosna_03",
+   "rodzina": "sosna",
+   "nazwa": "sosna (jodła Douglasa)",
+   "ksztalt": "iglaste",
+   "rozmiar": 17.83,
+   "promien": 6.52
+  },
+  {
+   "spt": "sosna_04",
+   "rodzina": "sosna",
+   "nazwa": "sosna (jodła Douglasa)",
+   "ksztalt": "iglaste",
+   "rozmiar": 22.24,
+   "promien": 6.62
+  },
+  {
+   "spt": "sosna_05",
+   "rodzina": "sosna",
+   "nazwa": "sosna (jodła Douglasa)",
+   "ksztalt": "iglaste",
+   "rozmiar": 18.81,
+   "promien": 12.69
+  },
+  {
+   "spt": "sosna_06",
+   "rodzina": "sosna",
+   "nazwa": "sosna (jodła Douglasa)",
+   "ksztalt": "iglaste",
+   "rozmiar": 23.62,
+   "promien": 7.54
+  },
+  {
+   "spt": "sosna_07",
+   "rodzina": "sosna",
+   "nazwa": "sosna (jodła Douglasa)",
+   "ksztalt": "iglaste",
+   "rozmiar": 19.64,
+   "promien": 6.97
+  },
+  {
+   "spt": "sosna_08",
+   "rodzina": "sosna",
+   "nazwa": "sosna (jodła Douglasa)",
+   "ksztalt": "iglaste",
+   "rozmiar": 20.85,
+   "promien": 6.96
+  },
+  {
+   "spt": "sosna_09",
+   "rodzina": "sosna",
+   "nazwa": "sosna (jodła Douglasa)",
+   "ksztalt": "iglaste",
+   "rozmiar": 21.5,
+   "promien": 5.07
+  },
+  {
+   "spt": "sosna_10",
+   "rodzina": "sosna",
+   "nazwa": "sosna (jodła Douglasa)",
+   "ksztalt": "iglaste",
+   "rozmiar": 18.78,
+   "promien": 9.61
+  },
+  {
+   "spt": "sosna_11",
+   "rodzina": "sosna",
+   "nazwa": "sosna (jodła Douglasa)",
+   "ksztalt": "iglaste",
+   "rozmiar": 12.99,
+   "promien": 5.0
+  },
+  {
+   "spt": "sosna_12",
+   "rodzina": "sosna",
+   "nazwa": "sosna (jodła Douglasa)",
+   "ksztalt": "iglaste",
+   "rozmiar": 14.65,
+   "promien": 4.56
+  },
+  {
+   "spt": "sosna_13",
+   "rodzina": "sosna",
+   "nazwa": "sosna (jodła Douglasa)",
+   "ksztalt": "iglaste",
+   "rozmiar": 15.97,
+   "promien": 4.76
+  }
+ ]
+}

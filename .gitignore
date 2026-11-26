@@ -1,0 +1,30 @@
+# samodzielny Kreator obszarów: lokalne ustawienia i wszystko, co powstaje przy pracy
+ustawienia.json
+mapy/
+_obszary/*
+!_obszary/baza/
+kopie/
+kreator_obszarow/paczki/
+*_log.txt
+__pycache__/
+# zasoby z plików gry: powstają u użytkownika (zasoby_gry.py), nigdy w repo ani w paczce
+zasoby.json
+budynki_gry/katalog.json
+budynki_gry/gra/
+budynki_gry/arkusze/
+budynki_gry/cache/
+budynki_gry/tekstury/
+_assety/z_gry/
+_obszary/baza/podloze/
+# exe (buduj_exe.py)
+kreator.exe
+kreator_konsola.exe
+_internal/
+_budowa_exe/
+kreator_log.txt
+kreator_obszarow/w1_kreator_samodzielny.zip
+_wydanie/
+# pamięć podręczna liczona u użytkownika (np. miasto_budynki.json z analizy budynków gry)
+_cache/
+# pomiar bagien gry (bagna_gry.py): obrazy i raporty z plików gry, tylko lokalnie
+bagna/

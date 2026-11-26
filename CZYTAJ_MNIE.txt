@@ -1,0 +1,98 @@
+﻿ATLAS DŻINNA 0.3 — kreator obszarów (Wiedźmin 1 Enhanced Edition)
+=====================================================================
+
+Nieoficjalny utwór fanowski. Nieautoryzowany i niewspierany przez CD PROJEKT RED.
+Paczka nie zawiera żadnych plików gry: modele budynków, tekstury i katalogi kreator robi
+sam z TWOJEJ instalacji Wiedźmina (przycisk „Zasoby z gry…”).
+
+Co to jest
+----------
+Program do szybkiego robienia nowych lokacji do Wiedźmina 1: teren, drogi, las, rzeka,
+budynki, płoty i palisady z modeli gry. Gotowa mapa to osobny moduł (przygoda) do zagrania
+w grze i do dalszej pracy w D'jinni.
+
+Wymagania
+---------
+- Windows 10 lub nowszy, Wiedźmin 1 Enhanced Edition (GOG / Steam / pudełko).
+- Ok. 600 MB wolnego miejsca (program 150 MB + zasoby z gry ok. 300 MB + mapy).
+- Python NIE jest potrzebny. Blender (4.2 lub nowszy) — tylko jeśli chcesz rzeźbić teren w Blenderze.
+
+Instalacja
+----------
+Rozpakuj cały folder w dowolne miejsce z prawem zapisu (np. Dokumenty albo D:\Mody).
+NIE do Program Files — kreator zapisuje obok siebie mapy, ustawienia i zasoby.
+
+Pierwsze uruchomienie
+---------------------
+1. Uruchom kreator.exe.
+2. Przewodnik „Pierwsza konfiguracja” prowadzi krok po kroku: język (polski / English / русский),
+   folder gry (GOG/Steam wykrywa sam), poprawka restype.ini, folder modułów, Blender (nie jest
+   wymagany) i modele budynków z gry („Przygotuj teraz” — kilka do kilkunastu minut, tylko raz).
+   Zwykle wystarczy czytać i klikać „Dalej”. Powtórka: Ustawienia… → „Pierwsza konfiguracja od nowa”.
+3. Język i rozmiar tekstu zmienisz w oknie Ustawienia… (zmiana działa po ponownym uruchomieniu).
+4. „Nowa mapa…”: wybierz rodzaj po lewej (plener, miasto i pola, podziemia: jaskinia, krypta,
+   kanały), wpisz nazwę, rozmiar i ziarno, obejrzyj plan z góry -> „Utwórz”. Ustawienia rodzaju
+   (bramy miasta, udziały upraw, woda na bagnach, rozmiar krypty...) są w „Generatory ▾”.
+5. Popraw mapę pędzlami (klawisze 1-0, Q, W, E; opis na dole okna) i „Zbuduj mapę i moduł”.
+   Widok: Ctrl+kółko = przybliż/oddal, środkowy przycisk albo Spacja+lewy = przesuwanie,
+   strzałki, + / -, Home = cała mapa. Okno można powiększyć.
+   Linia (0): klik przy narożniku innej linii przyciąga punkt, klik w pierwszy punkt zamyka
+   linię. Palisada na drodze dostaje bramę (rama i skrzydła z Odmętów, otwierają się w grze).
+6. Gra: Nowa gra -> Przygody -> moduł „mapa_…” albo „m_…”. D'jinni: File -> Open.
+
+!!! WAŻNE: BŁĄD D'JINNI — PILNUJ TEGO PO KAŻDYM ZAPISIE !!!
+-----------------------------------------------------------
+D'jinni ma błąd: przy zapisie modułu wycina z niego kolizję (.oct) i nawigację (.wob) obszaru.
+Zapis się udaje i nic nie ostrzega, ale taki moduł u innych graczy wyrzuca grę do pulpitu przy
+wczytywaniu (u Ciebie może działać dzięki linii w restype.ini). To błąd D'jinni, nie kreatora.
+Co robić:
+1. Po KAŻDYM zapisie w D'jinni zamknij moduł (Close Module).
+2. W kreatorze kliknij „Napraw moduł po D'jinni…” (lewy panel): kreator wkłada oba pliki
+   z powrotem (kopia obok: <moduł>.adv.przed_naprawa).
+3. Zawsze przed wysłaniem modułu komuś. „Paczka dla innych” naprawia moduł sama.
+Kreator sprawdza moduły przy starcie i po powrocie do okna; zepsuty moduł świeci na czerwono.
+
+restype.ini (zalecane, jeśli edytujesz moduł w D'jinni)
+------------------------------------------------------
+D'jinni przy zapisie modułu wycina z niego kolizję i nawigację mapy. Gra czyta je wtedy luzem
+z Data\Meshes, ale tylko z dopisaną linią w System\restype.ini. Ustawienia -> wiersz
+„restype.ini” -> „Dopisz” (kopia obecnego pliku: restype.ini.przed_oct_wob). Bez D'jinni
+niepotrzebne: kreator sam wkłada wszystko do modułu.
+
+D'jinni
+-------
+- Przed „Zbuduj mapę i moduł” zamknij moduł w D'jinni (Close Module, bez zapisu),
+  inaczej D'jinni nadpisze nową wersję starą.
+- Nazwa modułu ma najwyżej 16 znaków (kreator pilnuje tego sam).
+
+Blender (opcjonalnie)
+---------------------
+- „Otwórz w Blenderze”: teren, drogi, drzewa, domy i płoty w Blenderze. Panel N > „W1 Kreator”
+  > „Zapisz dla kreatora” — okno kreatora samo wczyta zmiany.
+- Ustawienia -> „Dodatek Blendera” -> „Zainstaluj”: panel działa też w plikach .blend
+  otwieranych ręcznie (lista map, „Wczytaj z kreatora”).
+
+Gdzie co jest
+-------------
+kreator.exe              program
+mapy\, _obszary\         Twoje mapy (projekty)
+budynki_gry\, _assety\   zasoby z gry zrobione u Ciebie (nie rozdawaj ich dalej)
+ustawienia.json          ścieżki z okna Ustawienia
+kreator_log.txt          log okna (przy problemach)
+
+Biblioteka lokacji (D'jinni)
+----------------------------
+„Biblioteka…” -> „Zapisz mapę”: teren mapy (wysokości, drogi, drzewa, trawa, woda — bez budynków,
+płotów i skał) trafia do Data\Meshes\Locations\ZL_… jako lokacja do wyboru w D'jinni, jak oficjalne:
+Module Explorer -> Areas -> Add New Area -> Locations -> ZL_… -> plik .set. Ten sam teren możesz
+dać do wielu modułów. Usuwanie z biblioteki psuje obszary zrobione na tym terenie.
+
+Paczka dla innych graczy
+------------------------
+„Paczka dla innych” robi zip z modułem i instrukcją (bez plików gry). Odbiorca nie potrzebuje
+kreatora.
+
+Licencja
+--------
+Kod: MIT (plik LICENSE). Wiedźmin i jego zasoby należą do CD PROJEKT RED; kreator ich nie
+rozpowszechnia.
